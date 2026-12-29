@@ -159,4 +159,4 @@ This project is open-source and available under the [MIT License](https://openso
 
 ---
 
-> Built with ❤️ for the Hackathon — Powered by Groq & Streamlit
+> Built with ❤️— Powered by Groq & Streamlit
